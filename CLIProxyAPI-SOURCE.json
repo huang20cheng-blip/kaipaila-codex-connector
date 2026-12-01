@@ -1,0 +1,6 @@
+{
+  "upstream_release": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.1/CLIProxyAPI_8.1.1_windows_amd64.zip",
+  "archive_sha256": "f345c06313e487e474baf03fda1e3ec8a76c26bf2e3f57f3c7dcbd60857c1b2c",
+  "exe_sha256": "aa4faf13862209c94b1556236ddb193fe3608614e0d19c5a7e6b6f07db07efff",
+  "release_license_retained": true
+}
