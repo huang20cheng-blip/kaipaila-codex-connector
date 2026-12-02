@@ -4,7 +4,7 @@ Codex 本地连接器为开拍啦AI导演台提供本机聊天接口。连接成
 
 ## 系统要求
 
-Windows x64，需安装 Chrome 或 Microsoft Edge。当前发布版本为 1.0.1，提供图形安装包。[下载 Windows x64 安装包](https://github.com/huang20cheng-blip/kaipaila-codex-connector/releases/download/v1.0.1/KaipailaCodexConnector-1.0.1-Windows-x64.exe)
+Windows x64，需安装 Chrome 或 Microsoft Edge。当前发布版本为 1.0.2，提供图形安装包。[下载 Windows x64 安装包](https://github.com/huang20cheng-blip/kaipaila-codex-connector/releases/download/v1.0.2/KaipailaCodexConnector-1.0.2-Windows-x64.exe)
 
 ## 使用方法
 
